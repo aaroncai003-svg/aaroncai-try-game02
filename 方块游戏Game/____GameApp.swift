@@ -1,9 +1,11 @@
-//___FILEHEADER___
+//
+//  方块游戏Game
+//
 
 import SwiftUI
 
 @main
-struct ___PACKAGENAME:identifier___App: App {
+struct 方块游戏GameApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
